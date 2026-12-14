@@ -1,0 +1,28 @@
+[project]
+name = "SmartOwl"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain"
+    "langchain_ollama"
+    "langchain_chroma"
+    "langchain-community"
+    "langchain-text-splitters"
+    "pymupdf4llm"
+    "pydantic"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ingestion"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

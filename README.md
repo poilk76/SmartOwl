@@ -6,4 +6,4 @@
 
 ## Contributing
 
-<p>Contributions are always welcome! However, fully AI-generated issues and pull requests will be rejected immediately.</p>
+<p>Contributions are always welcome!.</p>
